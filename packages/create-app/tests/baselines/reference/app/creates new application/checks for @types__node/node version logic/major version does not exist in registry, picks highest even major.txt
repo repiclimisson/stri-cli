@@ -2,7 +2,7 @@
 
 [STDERR]
 No version of @types/node found with major 30, falling back to 20.x
-
+Rerun this command with the hidden flag --node-version to manually specify the Node.js major version
 [FILES]
 ::::/home/node-version-test/.gitignore
 # Logs
